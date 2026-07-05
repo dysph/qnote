@@ -1,0 +1,321 @@
+html,
+body,
+#q-app {
+  min-height: 100%;
+}
+
+body {
+  background: #f6f1e8;
+  color: #332a20;
+}
+
+.qnote-shell {
+  background:
+    radial-gradient(circle at top left, rgba(243, 199, 95, 0.2), transparent 30rem), #f6f1e8;
+}
+
+.qnote-page {
+  display: grid;
+  grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.notes-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-right: 1px solid #e5d9c2;
+  background: #fbf4df;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.25rem 1rem;
+}
+
+.sidebar-header h1 {
+  margin: 0;
+  color: #332a20;
+  font-size: 2rem;
+  font-weight: 750;
+  line-height: 1;
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  color: #8a7659;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.search-input {
+  margin: 0 1rem 1rem;
+  padding: 0 0.7rem;
+  border: 1px solid #e5d9c2;
+  border-radius: 10px;
+  background: #fffdf8;
+}
+
+.notes-list {
+  flex: 1;
+  min-height: 0;
+}
+
+.note-row {
+  margin: 0.35rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  color: #5f5140;
+}
+
+.note-row--active {
+  border-color: #efca72;
+  background: #f6d365;
+  color: #332a20;
+}
+
+.note-title {
+  font-weight: 700;
+}
+
+.note-date {
+  margin-top: 0.35rem;
+}
+
+.empty-list {
+  padding: 1rem;
+  color: #8a7659;
+  text-align: center;
+}
+
+.note-workspace {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 100vh;
+  background: #fffdf8;
+}
+
+.workspace-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 56px;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #eadfca;
+  background: rgba(255, 253, 248, 0.92);
+  backdrop-filter: blur(10px);
+}
+
+.workspace-toolbar .q-btn {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.workspace-toolbar .q-btn__content {
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+}
+
+.toolbar-spacer {
+  flex: 1;
+}
+
+.dirty-state,
+.saved-state {
+  color: #8a7659;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.dirty-state {
+  color: #a36b00;
+}
+
+.editor-shell {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.title-input {
+  padding: 1.2rem 1.5rem 0.4rem;
+  color: #332a20;
+  font-size: 2rem;
+  font-weight: 750;
+}
+
+.title-input textarea,
+.title-input input {
+  color: #332a20;
+  font-size: 2rem;
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.mobile-mode-toggle {
+  padding: 0.25rem 1rem 0.75rem;
+}
+
+.editor-grid {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 0;
+}
+
+.body-input,
+.markdown-preview {
+  min-width: 0;
+  min-height: 0;
+  padding: 0.25rem 1.5rem 1.5rem;
+}
+
+.body-input {
+  border-right: 1px solid #eadfca;
+}
+
+.body-input textarea {
+  min-height: calc(100vh - 160px);
+  color: #3d3426;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.markdown-preview {
+  overflow: auto;
+  background: #fffdf8;
+  color: #3d3426;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.markdown-preview h1,
+.markdown-preview h2,
+.markdown-preview h3 {
+  color: #332a20;
+  line-height: 1.2;
+}
+
+.markdown-preview h1 {
+  margin-top: 0.2rem;
+  font-size: 2rem;
+}
+
+.markdown-preview h2 {
+  font-size: 1.55rem;
+}
+
+.markdown-preview h3 {
+  font-size: 1.25rem;
+}
+
+.markdown-preview blockquote {
+  margin: 1rem 0;
+  padding: 0.65rem 1rem;
+  border-left: 4px solid #f3c75f;
+  border-radius: 8px;
+  background: #fff7df;
+  color: #6a5a45;
+}
+
+.markdown-preview code {
+  border-radius: 5px;
+  background: #f3ead7;
+  color: #2f281f;
+  font-size: 0.92em;
+}
+
+.markdown-preview pre {
+  overflow: auto;
+  padding: 1rem;
+  border: 1px solid #eadfca;
+  border-radius: 10px;
+  background: #f3ead7;
+}
+
+.markdown-preview a {
+  color: #8d6e3f;
+  font-weight: 700;
+}
+
+.empty-detail {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: #8a7659;
+  text-align: center;
+}
+
+.empty-detail .q-icon {
+  color: #d8bc77;
+  font-size: 4rem;
+}
+
+.empty-detail h2 {
+  margin: 1rem 0 0.25rem;
+  color: #332a20;
+}
+
+.back-button {
+  color: #5f5140;
+}
+
+@media (max-width: 1023px) {
+  .qnote-page {
+    display: block;
+  }
+
+  .notes-sidebar,
+  .note-workspace {
+    min-height: 100vh;
+    border-right: 0;
+  }
+
+  .editor-grid,
+  .editor-grid--preview-only {
+    display: block;
+  }
+
+  .body-input {
+    border-right: 0;
+  }
+
+  .body-input textarea {
+    min-height: calc(100vh - 230px);
+  }
+
+  .markdown-preview {
+    min-height: calc(100vh - 230px);
+  }
+
+  .workspace-toolbar {
+    gap: 0.25rem;
+    padding-right: 0.55rem;
+    padding-left: 0.55rem;
+  }
+
+  .workspace-toolbar .q-btn {
+    min-height: 38px;
+    padding-right: 0.35rem;
+    padding-left: 0.35rem;
+    font-size: 0.75rem;
+  }
+
+  .title-input,
+  .body-input,
+  .markdown-preview {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+}
